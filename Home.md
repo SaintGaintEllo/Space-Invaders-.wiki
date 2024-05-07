@@ -1,0 +1,2 @@
+Welcome to the Space-Invaders- wiki!
+This project is aimed at creating a replica of the popular classic game, "Space Invaders" this project is made by SainGaintEllo with some help from MixMaxMoo, and MasterE08. The help is mainly with Git specifically commits and branches /pull requests.
